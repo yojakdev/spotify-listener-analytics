@@ -4,6 +4,20 @@
 
 [Open the notebook](spotify_listener_analytics.ipynb)
 
+## Interactive dashboard
+
+[Open the live Listener Experiment Lab](https://yojakdev.github.io/dashboards/spotify.html). Explore the synthetic A/B cohort by starting subscription, device and city tier, compare eligible Free-starter upgrades, switch model-evaluation metrics, and browse a separate simulated daily timeline.
+
+The dashboard uses 48 precomputed cohort comparisons, 120 daily aggregates and full-sample model-evaluation summaries; it does not export individual listener rows or IDs. It uses the original generator and notebook methods, including Welch confidence intervals, an eligible Free-starter conversion denominator, the original regression holdout and nested KNN cross-validation. Filtered subgroup intervals are exploratory and not multiple-testing adjusted.
+
+To reproduce the dashboard data (in the project environment below):
+
+```bash
+python dashboard_aggregates.py > dashboard_data.json
+```
+
+The key results were independently reproduced from the existing generator and model helpers. The dashboard is AI-assisted; no claim about actual Spotify listeners or deployed models.
+
 ## What the demo found
 
 | Question | Result on the synthetic data |
